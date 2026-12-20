@@ -1,0 +1,261 @@
+:root {
+  --primary: #0d2d62;
+  --primary-strong: #163d7a;
+  --primary-soft: #eaf1ff;
+  --accent: #f59e0b;
+  --success: #2bb673;
+  --danger: #ee5151;
+  --surface: #f5f7fb;
+  --card: #ffffff;
+  --text: #18212f;
+  --muted: #6b7280;
+  --border: #e6ebf2;
+  --shadow: 0 10px 24px rgba(8, 17, 39, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+  font-family: Inter, "Segoe UI", sans-serif;
+  background: var(--surface);
+  color: var(--text);
+}
+
+body {
+  min-height: 100vh;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f7f9fc 0%, #eef4ff 100%);
+}
+
+.sidebar {
+  background: linear-gradient(180deg, var(--primary) 0%, #0b2049 100%) !important;
+  box-shadow: 10px 0 40px rgba(6, 18, 40, 0.18);
+}
+
+.sidebar .ant-menu {
+  background: transparent;
+  border-inline-end: 0;
+}
+
+.sidebar .ant-menu-item {
+  color: rgba(255, 255, 255, 0.82);
+  border-radius: 12px !important;
+  margin: 6px 12px !important;
+  padding-inline: 18px !important;
+}
+
+.sidebar .ant-menu-item-selected {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 18px 12px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 8px 16px rgba(14, 30, 62, 0.18);
+}
+
+.brand-image {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+}
+
+.brand-text {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.brand-subtext {
+  font-size: 0.65rem;
+  opacity: 0.7;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.topbar {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 8px 20px rgba(18, 32, 57, 0.02);
+}
+
+.page-content {
+  padding: 24px;
+}
+
+.stats-card {
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 18px;
+  background: var(--card);
+  height: 100%;
+}
+
+.dashboard-grid .ant-card,
+.panel-card {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.metric-title {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.metric-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.metric-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(43, 182, 115, 0.1);
+  color: var(--success);
+}
+
+.progress-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: #edf2f7;
+  overflow: hidden;
+}
+
+.progress-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #3a8dff 0%, #17c29e 100%);
+}
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top left, #ebf4ff 0%, #f7f9fc 35%, #edf3ff 100%);
+  padding: 24px;
+}
+
+.login-card {
+  width: min(100%, 1120px);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 28px 50px rgba(8, 17, 39, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.login-brand {
+  margin-bottom: 24px;
+}
+
+.login-hero {
+  background: linear-gradient(180deg, #0a234d 0%, #0b2d61 100%);
+  color: white;
+  padding: 48px 40px;
+}
+
+.login-hero h1 {
+  color: white !important;
+  margin-bottom: 12px !important;
+}
+
+.login-hero p {
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 32px;
+}
+
+.login-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.1);
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.8rem;
+}
+
+.auth-form {
+  padding: 40px 32px;
+  background: white;
+}
+
+.auth-form .ant-form-item {
+  margin-bottom: 18px;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.google-button {
+  width: 100%;
+  border-radius: 12px;
+  height: 44px;
+}
+
+.mobile-callout {
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: var(--primary);
+  font-size: 0.9rem;
+}
+
+.summary-table .ant-table-thead > tr > th {
+  background: #f5f8ff;
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding: 14px;
+  }
+
+  .login-hero {
+    padding: 28px 22px;
+  }
+
+  .auth-form {
+    padding: 24px 18px;
+  }
+
+  .brand-box {
+    padding: 14px 12px;
+  }
+}

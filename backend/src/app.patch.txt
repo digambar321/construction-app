@@ -1,0 +1,17 @@
+Add these imports/routes to backend/src/app.js:
+
+import taskRoutes from "./routes/tasks.js";
+import agreementRoutes from "./routes/agreements.js";
+import documentRoutes from "./routes/documents.js";
+import projectDetailsRoutes from "./routes/projectDetails.js";
+
+app.use("/api/tasks", taskRoutes);
+app.use("/api/agreements", agreementRoutes);
+app.use("/api/documents", documentRoutes);
+app.use("/api/projects", projectDetailsRoutes);
+
+IMPORTANT: Sprint 1 already mounts /api/projects. To avoid route collision, instead change the projectDetails route to:
+app.use("/api/project-details", projectDetailsRoutes);
+
+Then call:
+GET /api/project-details/:id/details
